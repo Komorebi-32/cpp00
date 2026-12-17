@@ -1,36 +1,47 @@
-# cpp00
+*This project has been created as part of the 42 curriculum by bkaras-g.*
 
-Module 00 of the C++ Piscine at 42 Paris.
+# C++ Module 00
 
 ## Description
 
-This repository contains exercises and practice code for the first module of the C++ Piscine (42). The exercises focus on basic C++ syntax, compilation, and small programs to build familiarity with the language and tools.
+First module of the C++ series at 42. It moves from C to C++ through three small programs: a text converter, an interactive phone book, and a class rebuilt from its header and its log file.
 
-## Requirements
+**What it covers:** classes, member functions, static members, `std::string`, input and output streams.
 
-- A C++ compiler supporting C++ (g++, clang++)
-- make (if a Makefile is present)
+| Exercise | Program | What it does |
+|---|---|---|
+| `ex00` | `megaphone` | Prints its arguments in upper case. |
+| `ex01` | `phonebook` | Interactive phone book that keeps up to 8 contacts, with the commands `ADD`, `SEARCH` and `EXIT`. |
+| `ex02` | `account` | Recreates the missing `Account.cpp` of a bank account class, from its header, its tests and the expected log. |
 
-## Build
+## Instructions
 
-If the repository contains a Makefile, build with:
+You need a C++ compiler and `make`. Each exercise has its own folder and its own `Makefile`, and compiles with `-Wall -Wextra -Werror` in C++98.
 
 ```bash
+git clone https://github.com/Komorebi-32/cpp00.git
+cd cpp00/ex00
 make
 ```
 
-If no Makefile is present, compile individual files with:
+`make clean` removes the object files, `make fclean` also removes the program, and `make re` rebuilds everything.
 
-```bash
-g++ -Wall -Wextra -Werror -std=c++98 -o program file.cpp
+### Examples
+
+```console
+$ ./megaphone "shhhhh... I think the students are asleep..."
+SHHHHH... I THINK THE STUDENTS ARE ASLEEP...
+$ ./megaphone
+* LOUD AND UNBEARABLE FEEDBACK NOISE *
 ```
 
-## Usage
+## Resources
 
-Run compiled programs produced by the Makefile or compilation commands above. Specific usage depends on each exercise; check source files for details.
+- [Learn C++](https://www.learncpp.com/)
+- [ISO C++ FAQ: classes and objects](https://isocpp.org/wiki/faq/classes-and-objects)
+- [cppreference: `std::basic_string`](https://en.cppreference.com/w/cpp/string/basic_string)
 
-## Project structure
+### How AI was used
 
-- src/ or individual .cpp files — exercise implementations
-- includes/ or headers — header files (if present)
-- Makefile — (optional) build rules
+- AI was used as a teaching assistant. Apart from some rare boilerplate, the code was not generated with AI.
+- This README was drafted with Claude (Anthropic) from the source code and the subject.
